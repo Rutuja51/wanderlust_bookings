@@ -1,0 +1,66 @@
+<% layout("/layouts/boilerplate")%>
+<body>
+    
+    <div class="row">
+        <div class="col-8 offset-2">
+            <br><br>
+            <h3>Edit your listing</h3>
+            <form action="/listings/<%=listing._id%>?_method=PUT" method="POST" class="needs-validation" enctype="multipart/form-data" novalidate>
+            <div class="form-group mb-3">
+                <label for="title" class="form-lable">Title</label>
+                <input type="text" name="listing[title]" value="<%=listing.title%>" placeholder="Enter title"class="form-control" required>
+                    <div class="invalid-feedback">Please Enter valid Title</div>
+            </div>
+    
+            <div class="form-group mb-3">
+                <label for="" class="form-lable">Description</label>
+                <textarea name="listing[description]" cols="50" rows="5"
+                    class="form-control" required><%=listing.description%></textarea>
+                    <div class="invalid-feedback">Description should be Valid</div>
+            </div>
+<!--     
+            <div class="form-group mb-3">
+                <label for="" class="form-lable">Image URL</label>
+                <input type="text" name="listing[image][url]" value="<%=listing.image.url%>" placeholder="Enter image URL/Link"
+                    class="form-control" required>
+                    <div class="invalid-feedback">Image should be Valid</div>
+            </div> -->
+
+            <div class="mb-3 form-group">
+                    Original Listing Image <br><br>
+                    <img src="<%=originalImageURL%>" alt="" height ="200px" width="300px">
+            </div>
+
+            <div class="mb-3 form-group">
+                    <label for="image" class="form-lable">Update Image</label>
+                    <input type="file" name="listing[image][url]" class="form-control">
+            </div>
+    
+            <div class="row">
+                <div class="col-md-4 mb-3">
+                    <div class="form-group mb-3">
+                        <label for="" class="form-lable">Price</label>
+                        <input type="number" name="listing[price]" value="<%=listing.price%>" placeholder="Enter Price" class="form-control" required>
+                            <div class="invalid-feedback">Price should be Valid</div>
+                    </div>
+                </div>
+                <div class="col-md-8 mb-3">
+                    <div class="form-group mb-3">
+                        <label for="" class="form-lable">Country</label>
+                        <input type="text" name="listing[country]" value="<%=listing.country%>"
+                            placeholder="lsisting.image.url" class="form-control" required>
+                    </div>
+                    <div class="invalid-feedback">Country should be Valid</div>
+                </div>
+            </div>
+    
+            <div class="mb-3 form-group">
+                <label for="location" class="form-lable">Location</label>
+                <input type="text" name="listing[location]" value="<%=listing.location%>" placeholder="Enter Location" class="form-control" required>
+                    <div class="invalid-feedback">Location should be Valid</div>
+            </div>
+            <button class="btn btn-dark mb-3">Update Listing</button><br><br>
+            </form>
+        </div>
+    </div>
+</body>

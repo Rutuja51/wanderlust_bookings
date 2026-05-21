@@ -1,0 +1,195 @@
+/* body style starts */
+body {
+    font-family: "Plus Jakarta Sans", sans-serif !important;
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh;
+}
+
+.container {
+    flex: 1;
+}
+
+/* body style ends */
+/* Navabr */
+.navbar {
+    height: 5rem;
+    background-color: white;
+}
+
+.fa-compass {
+    color: rgb(223, 46, 14);
+    font-size: 2rem;
+}
+
+.nav-link {
+    color: #222222 !important;
+}
+
+.btn-search {
+    background-color: #f42d3a;
+    color: #fff;
+    border-radius: 2rem;
+    padding: 0 1rem;
+    margin-left: 1rem;
+}
+
+.btn-search:hover {
+    background-color: #fe424d;
+    color: #fff;
+    border-radius: 2rem;
+    padding: 0 1rem;
+}
+
+.btn-search i {
+    display: inline;
+    margin-right: 1rem;
+}
+
+.search-input {
+    border-radius: 2rem;
+    padding: 0.5rem 5rem;
+    font-size: 1rem;
+}
+
+/* Navabr ends here*/
+
+/* Footer styling starts */
+.f-info-link a {
+    text-decoration: none;
+    color: #222222;
+
+}
+
+.f-info-link a:hover {
+    text-decoration: underline;
+}
+
+.f-info {
+    height: 8rem;
+    background-color: rgb(238, 236, 236);
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    align-items: space-evenly;
+    text-align: center;
+
+}
+
+.f-info-link,
+.f-info-socials,
+.f-info-brand {
+    width: 100% !important;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.f-info-socials i {
+    margin: 0.7rem;
+    font-size: 1.5rem;
+}
+
+/* Footer styling ends*/
+
+/* card styling starts */
+.listing-card {
+    border: none !important;
+    margin-bottom: 2rem;
+}
+
+.card-img-top {
+    width: 100%;
+    border-radius: 1rem !important;
+    object-fit: cover !important;
+}
+
+.card-body {
+    padding: 0 !important;
+}
+
+.card-text p {
+    font-weight: 400 !important;
+}
+
+.listing-link {
+    text-decoration: none;
+}
+
+.card-img-overlay {
+    opacity: 1;
+}
+
+.card-img-overlay:hover {
+    opacity: 0.5;
+    background-color: white;
+    cursor: pointer;
+}
+
+/* card styling ends */
+
+/* new page styling starts */
+.add-btn {
+    background-color: rgb(223, 46, 14);
+    border: none;
+}
+
+/* new page styling starts */
+
+/* show page style starts */
+.show-img {
+    height: 30vh;
+}
+
+/* show page style end */
+
+
+/*MAP Styling starts here*/
+#map {
+    height: 400px;
+    width: 100vh;
+}
+
+/*MAP Styling ends here*/
+
+/*Index Page sytaling starts here*/
+#filters {
+    display: flex;
+    flex-direction: row;
+    flex-wrap: wrap;
+    align-items: center;
+}
+
+.filter {
+    margin-top: 1rem;
+    text-align: center;
+    margin-right: 2rem;
+    margin-top: 2rem;
+    opacity: 0.8;
+}
+
+.filter:hover {
+    opacity: 1;
+    cursor: pointer;
+}
+
+.filter p {
+    font-size: 0.8rem;
+}
+
+.tax-info {
+    display: none;
+}
+
+.tax-toggle {
+    border: 1px solid black;
+    border-radius: 1rem;
+    height: 2.5rem;
+    padding: 1rem;
+    margin-left: 1rem;
+    display: flex;
+    align-items: center;
+    margin-top: 1rem;
+}
+
+/*Index Page sytaling ends here*/
